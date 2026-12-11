@@ -1,7 +1,7 @@
 Package: BOLDconnectR
 Title: Retrieve, Transform and Analyze the Barcode of Life Data Systems
         Data
-Version: 1.0.3
+Version: 1.0.4
 Authors@R: c(
     person("Sameer", "Padhye", , "spadhye@uoguelph.ca", role = c("aut", "cre")),
     person("Liliana", "Ballesteros-Mejia", , "cballest@uoguelph.ca", role = "aut"),
@@ -28,13 +28,13 @@ Imports: ape (>= 5.5), BAT (>= 2.0), data.table (>= 1.13), dplyr (>=
         skimr (>= 2.1.2), tidyr (>= 1.1.1), utils, vegan (>= 2.5.7)
 Suggests: Biostrings, BiocManager, DT, msa, muscle, knitr, rmarkdown
 VignetteBuilder: knitr
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-09-17 20:10:30 UTC; sameerpadhye
+Packaged: 2026-12-10 12:09:10 UTC; sameerpadhye
 Author: Sameer Padhye [aut, cre],
   Liliana Ballesteros-Mejia [aut],
   Timothy Agda [aut],
   Jireh Agda [aut],
   Sujeevan Ratnasingham [aut]
 Repository: CRAN
-Date/Publication: 2026-09-20 09:10:20 UTC
+Date/Publication: 2026-12-11 09:10:27 UTC

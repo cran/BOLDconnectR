@@ -1,7 +1,7 @@
-46753772763c6b19b1bf247bf67192b5 *DESCRIPTION
+7727997319114ee53c3c0a1c52060649 *DESCRIPTION
 1175a9de6579341570dd4497d102d5be *LICENSE
 33f7e050a40ca350604d8b5bbf86a851 *NAMESPACE
-5fc5397b10477770573b7ce2e741cc8d *NEWS.md
+e30c3c92cda58d8b8d16aedbc0cc72da *NEWS.md
 6eb847a2e2e7107c56fa37a7fda2331f *R/external.bold.analyze.align.R
 4f967c80390de3101824947a631919ca *R/external.bold.analyze.diversity.R
 ea7e66af9fbe59cad702674d804f8ac9 *R/external.bold.analyze.map.R
@@ -12,7 +12,7 @@ abda23e86393f2ae105945e618a3fbee *R/external.bold.export.R
 5c8977a0fb5c57d884fb8a604fd9f3aa *R/external.bold.fetch.R
 1531b5718f0be67e8af80f7795012556 *R/external.bold.fields.info.R
 11b4ab7ec634d2e93cd7849f7b383cec *R/external.bold.full.search.R
-9b6c31dab42621c281297c774c6a838c *R/external.bold.public.search.R
+f011b32f807710666847c93c1f1ea9c7 *R/external.bold.public.search.R
 ec564ee16a43cb59455cad24c297ea4a *R/globals.R
 11c7adfbbbf3e1a87b4944d620ffccee *R/helper.align.msa.gen_ape_obj.R
 9978decc72af216851a69c1ed423ad3c *R/helper.column_presets.R
@@ -28,13 +28,13 @@ a9a962a47bba9c48c346bcbfa1cda1f3 *R/helper.functions.4.bold.public.search.R
 d766f4f75e148846fdc070582d26e95a *R/test.data.R
 5a49811530bc65a3bfcb5314f892b055 *R/test.data2.R
 53eb61a1065716d6a4e83901cebf4451 *README.md
-aa5e5a2cbfaea3d9b6cdbe378ac48cee *build/partial.rdb
-93ec4503aa42382175ecee3414e5279b *build/vignette.rds
+29cf7d47d34a2b0e7ae0e2046f2d132b *build/partial.rdb
+adc65db0a94f69575c5e499fbb863cb9 *build/vignette.rds
 3f1669fe2b5dd44ee2fbd3de36119e5a *data/test.data.rda
 803b846c83edfab7340ad1bad9b81f1e *data/test.data2.rda
-c054416ea66f0cb5f2f1a80690a45fe5 *inst/doc/boldconnectr_workflow.R
-fd3c55c0b5372a1cd4105078ff64b027 *inst/doc/boldconnectr_workflow.Rmd
-d6a8af5cb85d75e8dc3916743cf1e08d *inst/doc/boldconnectr_workflow.html
+56dad49846f519841be1351bb44b5151 *inst/doc/boldconnectr_workflow.R
+9dfa426a9da53d2383f99f249ac21180 *inst/doc/boldconnectr_workflow.Rmd
+56d673e767bb2536136206362f8ec265 *inst/doc/boldconnectr_workflow.html
 80e857b614a55f349b2eee2c239d8836 *man/base_url_parse.Rd
 520e0d4570976946e11b81ec3d489852 *man/bold.analyze.align.Rd
 0ff023d3337778a61f32db56ab558bd7 *man/bold.analyze.diversity.Rd
@@ -69,4 +69,4 @@ bf2f1ad432ecccee3400afe533404113 *man/figures/lifecycle-superseded.svg
 35900c6a8bb46c997d8471977fb836d0 *man/taxon_hierarchy_count.Rd
 f19bf96683f2653c61f4459ded351894 *man/test.data.Rd
 521bd47f19aab1f338dc99deb8cbface *man/test.data2.Rd
-fd3c55c0b5372a1cd4105078ff64b027 *vignettes/boldconnectr_workflow.Rmd
+9dfa426a9da53d2383f99f249ac21180 *vignettes/boldconnectr_workflow.Rmd
